@@ -7,3 +7,4 @@ elif zar1%2!=0 and zar2%2!=0:
    print("Beşiktaş")
 else:
    print("Berabere")
+
